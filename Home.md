@@ -27,7 +27,7 @@ slidePage3 特别适合主流前端框架开发，无任何依赖库，Gzip压�
   * [slidepage.slideFile(page)](#slidepageslidefilepage)
   * [slidepage.destroy()](#slidepagedestroy)
   * [slidepage.update()](#slidepageupdate)
-* [Troubleshooting(常见问题汇总)]()
+* [Troubleshooting(常见问题汇总)](https://github.com/lipten/slidePage/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E6%B1%87%E6%80%BB)
 
 
 ## Usage
